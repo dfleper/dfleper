@@ -179,7 +179,7 @@ Spring Boot · Spring Security · Thymeleaf · MariaDB · Flyway · OpenAPI · D
       <p>
         <strong>Repositorio:</strong>
         <a href="https://github.com/dfleper/PRW-TT2025"><strong>Ver en GitHub</strong></a><br></p>
-      <p><strong>Demo:</strong>
+      <p><strong>Demo Desplegada:</strong>
         <a href="https://prw-tt2025-production.up.railway.app/"><strong>Ver proyecto</strong></a>
       </p>
       </small>
@@ -201,7 +201,7 @@ Spring Boot · Spring Security · Thymeleaf · MariaDB · Flyway · OpenAPI · D
       <p>
         <strong>Repositorio:</strong>
         <a href="https://github.com/dfleper/TempInbox"><strong>Ver en GitHub</strong></a><br></p>
-      <p><strong>Demo:</strong>
+      <p><strong>Demo Desplegada:</strong>
         <a href="https://tempinbox-frontend-production.up.railway.app/"><strong>Ver proyecto</strong></a>
       </p>
       </small>
@@ -224,7 +224,7 @@ Spring Boot · Spring Security · Thymeleaf · MariaDB · Flyway · OpenAPI · D
       <p>
         <strong>Repositorio:</strong>
         <a href="https://github.com/dfleper/MessApp"><strong>Ver en GitHub</strong></a><br></p>
-      <p><strong>Demo:</strong>
+      <p><strong>Demo Desplegada:</strong>
         <a href="https://frontend-production-a39c.up.railway.app/"><strong>Ver proyecto</strong></a>
       </p>
       </small>
@@ -244,9 +244,30 @@ Spring Boot · Spring Security · Thymeleaf · MariaDB · Flyway · OpenAPI · D
       <p>
         <strong>Repositorio:</strong>
         <a href="https://github.com/dfleper/job-match-api"><strong>Ver en GitHub</strong></a><br></p>
-      <!-- <p><strong>Demo:</strong>
+      <!-- <p><strong>Demo Desplegada:</strong>
         <a href="https://github.com/dfleper/job-match-api"><strong>Ver proyecto</strong></a>
       </p> -->
+      </small>
+    </td>
+    </tr>
+        <td width="50%" valign="top">
+      <h3>Huevos del Valhalla</h3>
+      <div align="center">
+        <a href="https://github.com/dfleper/Unity2D" target="_blank" rel="noopener noreferrer">
+          <img src="./screenshots/logo_vikingo" alt="Preview Huevos del Valhalla" width="300">
+        </a>
+      </div>
+      <br>
+      <small>
+      <p>Primera aplicación en Unity 2D. Pruebas de Sprites, Movimientos, Animaciones, Colisiones, Sistema de Partículas, Materiales, Prefabs, Audio, etc..</p>
+      <br>
+      <p><strong>Tecnologías:</strong> Unity, C#.</p>
+      <p>
+        <strong>Repositorio:</strong>
+        <a href="https://github.com/dfleper/Unity2D"><strong>Ver en GitHub</strong></a><br></p>
+      <p><strong>Demo Desplegada:</strong>
+        <a href="https://unity2d-production.up.railway.app/"><strong>Ver proyecto</strong></a>
+      </p>
       </small>
     </td>
     </tr>

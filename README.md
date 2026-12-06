@@ -254,7 +254,7 @@ Spring Boot · Spring Security · Thymeleaf · MariaDB · Flyway · OpenAPI · D
       <h3>Huevos del Valhalla</h3>
       <div align="center">
         <a href="https://github.com/dfleper/Unity2D" target="_blank" rel="noopener noreferrer">
-          <img src="./screenshots/logo_vikingo" alt="Preview Huevos del Valhalla" width="300">
+          <img src="./screenshots/logo_vikingo.png" alt="Preview Huevos del Valhalla" width="300">
         </a>
       </div>
       <br>
